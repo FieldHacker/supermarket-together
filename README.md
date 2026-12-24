@@ -6,4 +6,4 @@ Downloads for our own mods. The Mod Updater in our mod pack reads this page when
 - `test.txt` is a version that is still being tested.
 - `files/` holds the mod files, named by their SHA-256.
 
-Nothing has been released yet.
+To play, you need our mod pack zip once. After that the game updates itself.
